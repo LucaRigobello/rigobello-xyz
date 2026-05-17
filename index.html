@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gianluca Rigobello</title>
+  <meta name="description" id="meta-description" content="Gianluca Rigobello works on go-to-market strategy at Crystal Intelligence, focused on bringing crypto to traditional financial institutions across the Americas.">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 18px;
+    }
+
+    body {
+      background: #fff;
+      color: #111;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      line-height: 1.6;
+      padding: 0 1.25rem;
+    }
+
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 3rem 0 4rem;
+    }
+
+    /* Language toggle */
+    .lang-toggle {
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.35rem;
+      margin-bottom: 3rem;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      color: #888;
+    }
+
+    .lang-toggle span {
+      color: #ccc;
+    }
+
+    .lang-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      color: #888;
+      font-size: inherit;
+      font-family: inherit;
+      letter-spacing: inherit;
+    }
+
+    .lang-btn:hover {
+      color: #111;
+    }
+
+    .lang-btn.active {
+      color: #111;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: default;
+    }
+
+    /* Header */
+    header {
+      margin-bottom: 2.5rem;
+    }
+
+    h1 {
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.4rem;
+    }
+
+    .subheading {
+      font-size: 1rem;
+      color: #444;
+      font-style: italic;
+    }
+
+    /* Body text */
+    .intro {
+      margin-bottom: 2.5rem;
+      font-size: 1rem;
+      color: #222;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+      letter-spacing: 0.01em;
+    }
+
+    .subsection {
+      margin-bottom: 1.25rem;
+    }
+
+    .subsection-title {
+      font-weight: 700;
+      display: inline;
+    }
+
+    .subsection-body {
+      display: inline;
+      color: #222;
+    }
+
+    /* Find me */
+    .find-me a {
+      color: #111;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .find-me a:hover {
+      color: #555;
+    }
+
+    /* Mobile */
+    @media (max-width: 480px) {
+      html {
+        font-size: 16px;
+      }
+
+      .container {
+        padding: 2rem 0 3rem;
+      }
+
+      .lang-toggle {
+        margin-bottom: 2rem;
+      }
+
+      header {
+        margin-bottom: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="lang-toggle" aria-label="Language selector">
+      <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
+      <span>|</span>
+      <button class="lang-btn" id="btn-pt" onclick="setLang('pt')">PT</button>
+    </nav>
+
+    <header>
+      <h1>Gianluca Rigobello</h1>
+      <p class="subheading" id="subheading"></p>
+    </header>
+
+    <p class="intro" id="intro"></p>
+
+    <section>
+      <h2 id="section-think-title"></h2>
+
+      <div class="subsection">
+        <span class="subsection-title" id="sub1-title"></span>
+        <span class="subsection-body" id="sub1-body"></span>
+      </div>
+
+      <div class="subsection">
+        <span class="subsection-title" id="sub2-title"></span>
+        <span class="subsection-body" id="sub2-body"></span>
+      </div>
+    </section>
+
+    <section class="find-me">
+      <h2 id="section-find-title"></h2>
+      <p id="find-body"></p>
+    </section>
+  </div>
+
+  <script>
+    var content = {
+      en: {
+        lang: 'en',
+        metaDescription: 'Gianluca Rigobello works on go-to-market strategy at Crystal Intelligence, focused on bringing crypto to traditional financial institutions across the Americas.',
+        subheading: 'Working to make crypto the backbone of modern-day finance.',
+        intro: 'At Crystal Intelligence, I plan and execute our go-to-market strategy across the Americas: US, Canada, and Latin America. Day-to-day, I work across business development, sales, customer success, marketing, and operations, with the current focus on traditional financial institutions.',
+        sectionThink: 'What I think about',
+        sub1Title: 'Agentic commerce.',
+        sub1Body: ' Most web traffic today is already AI agents, not humans. The attention economy is dying faster than people realize, and the financial rails underneath it were not built for machine-speed transactions. We need new approaches to KYC, KYT, and counterparty risk, built for a system where agents are the primary operators.',
+        sub2Title: 'Programmable money.',
+        sub2Body: ' Stablecoins are the only payment primitive that fits a 24/7 global agentic economy. You cannot run the next decade of digital commerce on 9-to-5 banking infrastructure from the 1970s. Legacy rails are dying. Stablecoins win by default.',
+        sectionFind: 'Find me',
+        findBody: '<a href="https://linktr.ee/lucarigobello" target="_blank" rel="noopener noreferrer">linktr.ee/lucarigobello</a>'
+      },
+      pt: {
+        lang: 'pt',
+        metaDescription: 'Gianluca Rigobello trabalha com estrategia de go-to-market na Crystal Intelligence, com foco em levar cripto para instituicoes financeiras tradicionais nas Americas.',
+        subheading: 'Trabalhando pra fazer cripto virar a base do sistema financeiro moderno.',
+        intro: 'Na Crystal Intelligence, planejo e executo nossa estrategia de go-to-market nas Americas: Estados Unidos, Canada e America Latina. No dia a dia, trabalho com business development, vendas, customer success, marketing e operacoes, com foco atual em instituicoes financeiras tradicionais.',
+        sectionThink: 'No que eu penso',
+        sub1Title: 'Agentic commerce.',
+        sub1Body: ' A maior parte do trafego da web hoje ja e de AI agents, nao humanos. A economia da atencao esta morrendo mais rapido do que se imagina, e a infraestrutura financeira por baixo dela nao foi construida pra transacoes em velocidade de maquina. Precisamos de novas abordagens pra KYC, KYT e risco de contraparte, feitas pra um sistema onde agentes sao os operadores principais.',
+        sub2Title: 'Dinheiro programavel.',
+        sub2Body: ' Stablecoins sao a unica primitiva de pagamento que se encaixa numa economia agentica, global, 24/7. Nao da pra rodar a proxima decada do comercio digital em infraestrutura bancaria dos anos 70, com horario comercial. Os trilhos legados estao morrendo. Stablecoins ganham por padrao.',
+        sectionFind: 'Onde me achar',
+        findBody: '<a href="https://linktr.ee/lucarigobello" target="_blank" rel="noopener noreferrer">linktr.ee/lucarigobello</a>'
+      }
+    };
+
+    function setLang(lang) {
+      var c = content[lang];
+
+      document.documentElement.lang = lang;
+      document.getElementById('meta-description').setAttribute('content', c.metaDescription);
+      document.getElementById('subheading').textContent = c.subheading;
+      document.getElementById('intro').textContent = c.intro;
+      document.getElementById('section-think-title').textContent = c.sectionThink;
+      document.getElementById('sub1-title').textContent = c.sub1Title;
+      document.getElementById('sub1-body').textContent = c.sub1Body;
+      document.getElementById('sub2-title').textContent = c.sub2Title;
+      document.getElementById('sub2-body').textContent = c.sub2Body;
+      document.getElementById('section-find-title').textContent = c.sectionFind;
+      document.getElementById('find-body').innerHTML = c.findBody;
+
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+
+      try { localStorage.setItem('lang', lang); } catch(e) {}
+    }
+
+    (function init() {
+      var saved;
+      try { saved = localStorage.getItem('lang'); } catch(e) {}
+      setLang(saved === 'pt' ? 'pt' : 'en');
+    })();
+  </script>
+</body>
+</html>

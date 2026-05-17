@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment variables
+.env
+.env.*
+
+# Node (in case tooling is added later)
+node_modules/
+npm-debug.log*
+
+# Editor directories
+.vscode/
+.idea/
